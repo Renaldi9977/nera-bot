@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Auth session (JANGAN pernah di-commit ke git)
+auth/
+
+# Database & persistent data
+data/
+
+# Environment config
+.env
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

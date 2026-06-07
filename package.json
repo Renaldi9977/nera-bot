@@ -1,0 +1,28 @@
+{
+  "name": "nera-bot",
+  "version": "1.0.0",
+  "description": "Nera - WhatsApp AI Bot powered by Baileys + Ollama",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "@hapi/boom": "^10.0.1",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "pino": "^9.3.2",
+    "pino-pretty": "^11.2.2",
+    "qrcode-terminal": "^0.12.0",
+    "sql.js": "^1.12.0",
+    "node-cache": "^5.1.2",
+    "p-queue": "^7.4.1",
+    "readline": "^1.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
